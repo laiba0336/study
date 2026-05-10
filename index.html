@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Smarter With AI Apps</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#111827;
+      overflow-x:hidden;
+    }
+
+    .hero{
+      min-height:100vh;
+      padding:50px 8%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:
+      linear-gradient(rgba(244,247,251,0.88),rgba(244,247,251,0.88)),
+      url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      position:relative;
+    }
+
+    .blur1,
+    .blur2{
+      position:absolute;
+      border-radius:50%;
+      filter:blur(120px);
+      opacity:0.25;
+      z-index:0;
+    }
+
+    .blur1{
+      width:300px;
+      height:300px;
+      background:#3b82f6;
+      top:-70px;
+      left:-70px;
+    }
+
+    .blur2{
+      width:280px;
+      height:280px;
+      background:#8b5cf6;
+      bottom:-60px;
+      right:-60px;
+    }
+
+    .container{
+      max-width:1200px;
+      width:100%;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:60px;
+      align-items:center;
+      position:relative;
+      z-index:2;
+    }
+
+    .left span{
+      background:#dbeafe;
+      color:#2563eb;
+      padding:10px 18px;
+      border-radius:30px;
+      font-size:14px;
+      font-weight:600;
+      display:inline-block;
+      margin-bottom:22px;
+    }
+
+    .left h1{
+      font-size:60px;
+      line-height:1.1;
+      margin-bottom:24px;
+      color:#0f172a;
+    }
+
+    .left p{
+      font-size:18px;
+      line-height:1.8;
+      color:#4b5563;
+      margin-bottom:35px;
+    }
+
+    .buttons{
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      text-decoration:none;
+      padding:16px 30px;
+      border-radius:16px;
+      font-weight:600;
+      transition:0.3s ease;
+      display:inline-block;
+    }
+
+    .primary{
+      background:#2563eb;
+      color:white;
+      box-shadow:0 12px 25px rgba(37,99,235,0.25);
+    }
+
+    .primary:hover{
+      transform:translateY(-3px);
+      background:#1d4ed8;
+    }
+
+    .secondary{
+      background:white;
+      border:2px solid #d1d5db;
+      color:#111827;
+    }
+
+    .secondary:hover{
+      background:#f9fafb;
+    }
+
+    .dashboard{
+      background:rgba(255,255,255,0.78);
+      backdrop-filter:blur(15px);
+      border:1px solid rgba(255,255,255,0.4);
+      padding:28px;
+      border-radius:30px;
+      box-shadow:0 18px 45px rgba(0,0,0,0.08);
+    }
+
+    .top-card{
+      background:linear-gradient(135deg,#2563eb,#8b5cf6);
+      padding:28px;
+      border-radius:24px;
+      color:white;
+      margin-bottom:25px;
+    }
+
+    .top-card h2{
+      font-size:28px;
+      margin-bottom:10px;
+    }
+
+    .top-card p{
+      line-height:1.7;
+      opacity:0.95;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .feature-box{
+      background:white;
+      padding:22px;
+      border-radius:20px;
+      transition:0.3s ease;
+    }
+
+    .feature-box:hover{
+      transform:translateY(-5px);
+      box-shadow:0 12px 25px rgba(0,0,0,0.06);
+    }
+
+    .feature-box h3{
+      margin:14px 0 10px;
+      font-size:18px;
+      color:#111827;
+    }
+
+    .feature-box p{
+      font-size:14px;
+      color:#6b7280;
+      line-height:1.6;
+    }
+
+    .emoji{
+      font-size:30px;
+    }
+
+    @media(max-width:950px){
+      .container{
+        grid-template-columns:1fr;
+      }
+
+      .left{
+        text-align:center;
+      }
+
+      .buttons{
+        justify-content:center;
+      }
+
+      .left h1{
+        font-size:46px;
+      }
+    }
+
+    @media(max-width:600px){
+      .hero{
+        padding:50px 6%;
+      }
+
+      .left h1{
+        font-size:36px;
+      }
+
+      .left p{
+        font-size:16px;
+      }
+
+      .features{
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+
+  <div class="blur1"></div>
+  <div class="blur2"></div>
+
+  <div class="container">
+
+    <div class="left">
+      <span>SAVE HOURS DAILY WITH AI</span>
+
+      <h1>Study Smarter Using Powerful AI Apps</h1>
+
+      <p>
+        Discover modern AI apps that help students study faster, stay organized,
+        summarize notes instantly, manage tasks, and boost productivity every day.
+        Perfect for school, university, and online learning.
+      </p>
+
+      <div class="buttons">
+        <a href="https://www.checkout-ds24.com/redir/635725/laiba_i52/" class="btn primary">Explore AI Apps</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="dashboard">
+
+        <div class="top-card">
+          <h2>Boost Productivity</h2>
+          <p>
+            Smart AI apps designed to help students focus better, save time,
+            and complete work more efficiently.
+          </p>
+        </div>
+
+        <div class="features">
+
+          <div class="feature-box">
+            <div class="emoji">📚</div>
+            <h3>Homework Help</h3>
+            <p>Understand difficult topics and complete assignments faster.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="emoji">⏰</div>
+            <h3>Time Saving</h3>
+            <p>Automate repetitive study tasks and save hours daily.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="emoji">📝</div>
+            <h3>Smart Notes</h3>
+            <p>Create cleaner and organized notes instantly with AI tools.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="emoji">🚀</div>
+            <h3>Study Faster</h3>
+            <p>Improve focus and productivity with intelligent study apps.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>
